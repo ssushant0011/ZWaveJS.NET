@@ -7,7 +7,7 @@
     "zwave-js": "9.4.0"
   },
   "devDependencies": {
-    "pkg": "^5.7.0"
+    "pkg": "^5.8.1"
   },
   "scripts": {
     "build": "pkg . --compress GZip -t host"
